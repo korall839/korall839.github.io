@@ -5,13 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>погода</title>
     <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js" defer></script>
 </head>
 <body>
     <h2>
         Погода
     </h2>
-    <div id="temperotur"></div>
-    <div id="osadki"></div>
-    <div id="davlenie"></div>
+    <table border="1">
+        <tr>
+            <th>
+                страна
+            </th>
+            <th>
+                температура °c
+            </th>
+            <th>
+                осадки мм
+            </th>
+            <th>
+                давление гПа
+            </th>
+        </tr>
+        <tr>
+            <th id="gorod"></th>
+            <th id="temperotur">загрузка...</th>
+            <th id="osadki">загрузка...</th>
+            <th id="davlenie">загрузка...</th>
+        </tr>
+    </table>
 </body>
 </html>

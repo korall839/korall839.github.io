@@ -3,3 +3,6 @@ body {
     background-color: rgb(15, 5, 20);
     color: #118cff;
 }
+table {
+    margin: auto;
+}
