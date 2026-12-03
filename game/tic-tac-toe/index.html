@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a000f">
+    <title>Крестики-нолики</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="logic.js" defer></script>
+</head>
+<body>
+    <main class="game">
+        <h1>Крестики-нолики</h1>
+        <p class="status" id="status" role="status" aria-live="polite">Ход игрока X</p>
+
+        <div class="board" role="grid" aria-label="Игровое поле">
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 1"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 2"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 3"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 4"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 5"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 6"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 7"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 8"></button>
+            <button class="cell" type="button" role="gridcell" aria-label="Клетка 9"></button>
+        </div>
+
+        <button class="restart" id="restart" type="button">Начать заново</button>
+    </main>
+</body>
+</html>

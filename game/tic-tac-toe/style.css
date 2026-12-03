@@ -1,0 +1,104 @@
+:root {
+    color-scheme: dark;
+    font-family: Arial, sans-serif;
+    background: #0a000f;
+    color: #e8ddff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 280px;
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+.game {
+    width: min(100%, 380px);
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    color: #bd86ff;
+    font-size: clamp(2rem, 8vw, 2.8rem);
+}
+
+.status {
+    min-height: 1.5em;
+    margin: 16px 0 22px;
+    color: #c5b2e8;
+    font-size: 1.15rem;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.cell {
+    aspect-ratio: 1;
+    border: 1px solid #55316f;
+    border-radius: 12px;
+    background: #170c20;
+    color: #d7a8ff;
+    font: inherit;
+    font-size: clamp(3rem, 18vw, 5rem);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.cell:hover:enabled {
+    background: #261333;
+    transform: translateY(-2px);
+}
+
+.cell:focus-visible,
+.restart:focus-visible {
+    outline: 3px solid #7cdcff;
+    outline-offset: 3px;
+}
+
+.cell:disabled {
+    cursor: default;
+}
+
+.cell[data-mark="O"] {
+    color: #7cdcff;
+}
+
+.cell.winning {
+    border-color: #b7ffca;
+    background: #183323;
+}
+
+.restart {
+    margin-top: 24px;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 8px;
+    background: #7136a0;
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.restart:hover {
+    background: #8748b8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
